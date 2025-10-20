@@ -1,0 +1,9 @@
+{
+  "Name": "AutoUnstuck",
+  "Author": "ooonate",
+  "Version": "1.0.0",
+  "Description": "Host-only: automatically detects and fixes the iPad movement freeze by nudging remote players.",
+  "UniqueID": "ooonate.AutoUnstuck",
+  "EntryDll": "AutoUnstuck.dll",
+  "MinimumApiVersion": "4.0.0"
+}

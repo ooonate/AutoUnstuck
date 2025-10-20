@@ -1,0 +1,81 @@
+# === Core Visual Studio / .NET ===
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.cache
+*.dbmdl
+*.pdb
+*.mdb
+*.log
+*.tlog
+*.tmp
+*.bak
+*.old
+
+# === Build outputs ===
+!AutoUnstuck.dll
+*.dll
+*.exe
+*.xml
+*.config
+*.manifest
+*.deps.json
+
+# === Rider / JetBrains ===
+.idea/
+*.iml
+
+# === macOS ===
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# === Windows ===
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# === Temporary files ===
+*.tmp
+*.temp
+*.swp
+*.swn
+*.swo
+*.sblite
+*.lock
+
+# === NuGet / Packages ===
+packages/
+*.nupkg
+*.snupkg
+*.nuspec
+*.PackageReference.props
+*.PackageReference.targets
+
+# === SMAPI Mods ===
+# Don't ignore manifest.json or source, just the compiled output folder.
+# If you copy directly into your Stardew Mods folder, prevent commits of local paths.
+Mods/
+!manifest.json
+
+# === Environment / Secrets ===
+.env
+.env.*
+secrets.json
+
+# === Visual Studio Code ===
+.vscode/
+.history/
+*.code-workspace
+
+# === Git metadata ===
+*.orig
+*.patch
+
+# === Logs ===
+*.log
+logs/
